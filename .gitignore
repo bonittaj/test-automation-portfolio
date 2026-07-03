@@ -1,0 +1,21 @@
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.qa.example
+!.env.staging.example
+!.env.production.example
+
+# macOS
+.DS_Store
+
+# Test artifacts
+output.json
+pytest_html_report.html
+tests/archive/
